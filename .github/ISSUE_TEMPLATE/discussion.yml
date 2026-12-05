@@ -1,0 +1,37 @@
+name: 討論
+description: 方案取捨, 規範或流程決策
+labels: [question]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: 要決定的問題
+      description: 一句話說明需要做出的決定.
+    validations:
+      required: true
+  - type: textarea
+    id: background
+    attributes:
+      label: 背景與依據
+      description: 為什麼現在需要決定, 相關程式, 文件或 Issue.
+    validations:
+      required: true
+  - type: textarea
+    id: options
+    attributes:
+      label: 選項與取捨
+      description: 每個選項的優缺點. 有建議時標示建議項目.
+      placeholder: |
+        1. 選項 A
+           - 優點:
+           - 缺點:
+        2. 選項 B
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: 完成條件
+      description: 需要留下的決定或後續 Issue, 使用 Checkbox.
+      value: |
+        - [ ] 

@@ -1,0 +1,49 @@
+name: 功能改進
+description: 新增功能, 支援新的資料格式, 或改善轉換結果
+labels: [enhancement]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: 目標
+      description: 要增加或對齊什麼, 為什麼需要.
+    validations:
+      required: true
+  - type: textarea
+    id: basis
+    attributes:
+      label: 背景與依據
+      description: WZ 或 NX 格式依據, 上游實作, 相關 Issue. 區分已確認與待確認事項.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: 範圍
+      description: 本次包含的內容. 刻意不做的部分列在範圍外.
+      value: |
+        - 範圍內:
+        - 範圍外:
+  - type: textarea
+    id: cross_repo
+    attributes:
+      label: 跨 repo 配套
+      description: NovaStory 的 NX 讀取端是否需要同步修改. 不需要可留空.
+  - type: dropdown
+    id: priority
+    attributes:
+      label: 優先度
+      options:
+        - P0 - 轉換失敗或輸出損毀
+        - P1 - 主要功能錯誤
+        - P2 - 一般問題
+        - P3 - 細節或暫緩
+  - type: textarea
+    id: done
+    attributes:
+      label: 完成條件
+      description: 可驗證的結果, 使用 Checkbox.
+      value: |
+        - [ ] 
+    validations:
+      required: true

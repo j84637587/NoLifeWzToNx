@@ -1,0 +1,67 @@
+name: Bug 回報
+description: 實際行為與預期或原版不符
+labels: [bug]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: 問題摘要
+      description: 一句話說明哪裡錯了, 以條列補充影響範圍.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: 重現步驟
+      description: 使用編號清單. 無法穩定重現時寫明發生頻率.
+      placeholder: |
+        1. 登入角色
+        2. 進入地圖 100000000
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 預期結果
+      description: 應有的輸出或行為, 有原版或上游依據時附上來源.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 實際結果
+      description: 實際的輸出, 錯誤訊息或日誌. 可附上有問題的 WZ 節點路徑.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: 環境
+      description: 轉換器 commit, WZ 來源版本, 執行的命令與參數, 以及作業系統.
+      placeholder: |
+        - 轉換器 commit:
+        - WZ 來源版本:
+        - 命令與參數:
+        - OS:
+  - type: textarea
+    id: confidence
+    attributes:
+      label: 確認程度
+      description: 哪些已確認, 哪些仍是推測, 例如原始碼判斷或實機重現.
+  - type: dropdown
+    id: priority
+    attributes:
+      label: 優先度
+      options:
+        - P0 - 轉換失敗或輸出損毀
+        - P1 - 主要功能錯誤
+        - P2 - 一般問題
+        - P3 - 細節或暫緩
+  - type: textarea
+    id: done
+    attributes:
+      label: 完成條件
+      description: 可驗證的結果, 使用 Checkbox.
+      value: |
+        - [ ] 
