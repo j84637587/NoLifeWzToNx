@@ -34,9 +34,9 @@ body:
     attributes:
       label: 優先度
       options:
-        - P0 - 轉換失敗或輸出損毀
-        - P1 - 主要功能錯誤
-        - P2 - 一般問題
+        - P0 - 阻擋其他工作或發佈
+        - P1 - 近期需要
+        - P2 - 一般改進
         - P3 - 細節或暫緩
   - type: textarea
     id: done
