@@ -4,7 +4,7 @@
 
 - 格式為 `type/issue-N-簡述`, 無對應 issue 時使用 `type/簡述`.
 - type 與 Conventional Commits 相同, 例如 feat, fix, docs, refactor, perf, test, build, ci 或 chore.
-- 簡述使用英文小寫, 單字以 `-` 連接, 例如 `fix/issue-316-same-map-portal`.
+- 簡述使用英文小寫, 單字以 `-` 連接, 例如 `fix/issue-12-nx-string-node`.
 - 多個 PR 一起整合測試時使用 `integration/簡述`, 測試結束後刪除.
 - GitHub Revert 按鈕產生的 `revert-*` 分支可以直接使用.
 - 不使用工具自動產生的名稱, 例如 `claude/<隨機名稱>`; 環境預設此類名稱時, 開始工作前先改名.
