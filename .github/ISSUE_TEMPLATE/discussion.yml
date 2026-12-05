@@ -1,6 +1,6 @@
 name: 討論
 description: 方案取捨, 規範或流程決策
-labels: [question]
+labels: [discussion]
 body:
   - type: textarea
     id: question
