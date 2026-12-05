@@ -3,7 +3,7 @@
 - Issue 表單: 在 GitHub 開新 Issue 時選用, 會自動加上對應 label. 已關閉空白 Issue.
   - [Bug 回報](ISSUE_TEMPLATE/bug.yml): `bug`.
   - [功能改進](ISSUE_TEMPLATE/feature.yml): `enhancement`.
-  - [討論](ISSUE_TEMPLATE/discussion.yml): `question`.
+  - [討論](ISSUE_TEMPLATE/discussion.yml): `discussion`.
 - [PR 範本](pull_request_template.md): 在 GitHub 開新 PR 時自動帶入.
 
 ## 撰寫格式
@@ -16,6 +16,33 @@
 ## 標題
 
 - Issue 標題直接寫摘要, 類型由表單的 label 標示, 不再加 [Bug], [功能] 或 [討論] 前綴.
+
+## Label
+
+- 每張 Issue 選一個主要類型, 優先度最多一個, 兩者分開管理. 各 repo 使用相同的 label 名稱.
+- Issue 表單只會套用已存在的 label. 優先度下拉選單不會轉成 label, 需要時開單後手動補上.
+
+| 類型 | 用途 | 常見 Commit type |
+| --- | --- | --- |
+| `bug` | 已確認的程式錯誤, 或不符合已採用規格的行為 | `fix` |
+| `enhancement` | 新增功能, 原版對齊, 或擴充, 改善既有功能 | `feat` |
+| `refactor` | 重構或架構整理, 保留既有對外行為 | `refactor` |
+| `documentation` | 文件新增, 修正或整理 | `docs` |
+| `maintenance` | CI, 建置, 依賴, 測試與其他維護 | `ci`, `build`, `test`, `chore` |
+| `discussion` | 規格或方案待確認, 需留下採用, 延期或不採用的決定 | 依實際修改 |
+
+- 不使用 `feature`. 新功能與改善一律使用 `enhancement`.
+- `discussion` 有結論後, 可改為實際交付的類型.
+
+| 優先度 | 說明 |
+| --- | --- |
+| `P0` | 緊急: 嚴重漏洞, 資料損失或服務無法運作 |
+| `P1` | 高: 影響核心功能, 或有明確的優先需求 |
+| `P2` | 一般: 納入正常排程 |
+| `P3` | 低: 未來改善或暫緩 |
+
+- 尚未評估時可不設定優先度. 沒有優先度不代表 `P2` 或 `P3`.
+- 優先度表示處理順序, 不表示確認程度, 進度或驗收結果.
 
 ## Commit 與 PR 標題
 
